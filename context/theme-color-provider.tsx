@@ -6,7 +6,12 @@ const BRAND_COLORS = [
   "#0055ff", // Blue
   "#00cc88", // Green
   "#3d8361", // Green 2
-  "#7c3aed", // Violet
+  "#7c3aed", // Violet,
+  "#215E61",
+  "#3291B6",
+  "#25343F",
+  "#85409D",
+  "#F3B95F",
 ];
 
 type ThemeColorContextType = {
